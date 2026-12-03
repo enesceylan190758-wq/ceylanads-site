@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Aranıyor…</title>
+<style>
+:root{--bg:#f7f5f0;--ink:#16181b;--mute:#5d6168;--btn:#1f9d55}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#eeeae2;--mute:#a3a7ad}}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:18px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;padding:16px}
+h1{font-size:clamp(2rem,9vw,3.6rem);margin:0 0 10px}
+#num{color:var(--mute);font-size:1.2rem;margin:0 0 28px;letter-spacing:.02em}
+#btn{display:inline-block;background:var(--btn);color:#fff;text-decoration:none;font-weight:700;font-size:1.6rem;padding:22px 64px;border-radius:999px}
+</style>
+</head>
+<body>
+<main>
+<h1 id="h">📞 Aranıyor...</h1>
+<p id="num"></p>
+<a id="btn" href="#">Ara</a>
+</main>
+<script src="ara.js"></script>
+</body>
+</html>
